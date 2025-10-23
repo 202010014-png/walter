@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "796820559340",
+    "project_id": "route-price-bd",
+    "storage_bucket": "route-price-bd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:796820559340:android:633a90dead44ef2292dcc9",
+        "android_client_info": {
+          "package_name": "com.mycompany.routeprice"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHCJIvAk8XY6AhLx6svj6i2fM5KNYTXuU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
